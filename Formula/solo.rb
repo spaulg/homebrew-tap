@@ -3,9 +3,9 @@ class Solo < Formula
   homepage "https://github.com/cardio-sh/solo"
   license :cannot_represent
   
-  #url "https://github.com/cardio-sh/solo/archive/refs/tags/v0.1.tar.gz"
-  #sha256 "xyz"
-  head "https://github.com/cardio-sh/solo.git", :branch => "master"
+  url "git@github.com:cardio-sh/solo.git", 
+      using: :git, 
+      tag: "v0.1"
 
   depends_on "go" => :build
   depends_on "protobuf" => :build
@@ -13,8 +13,8 @@ class Solo < Formula
   depends_on "protoc-gen-go-grpc" => :build
   
   def install
-    system "make"
-    system "make", "install"
+    system "make", "build"
+    system "make", "PREFIX=#{prefix}", "install"
   end
 
   test do
