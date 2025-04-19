@@ -1,17 +1,17 @@
-# Cardio-sh Tap
+# cardio.sh homebrew Tap
 
-## How do I install these formulae?
+## Adding the tap
 
-`brew install cardio-sh/tap/<formula>`
+The tap is private, so needs to be added separately to an install and using a custom ssh based git url.
+Note that ssh agent authentication must be configured for the current user for the clone to succeed.
 
-Or `brew tap cardio-sh/tap` and then `brew install <formula>`.
+`brew tap cardio-sh/tap git@github.com:cardio-sh/homebrew-tap.git`
 
-Or, in a `brew bundle` `Brewfile`:
+## Installing formula
 
-```ruby
-tap "cardio-sh/tap"
-brew "<formula>"
-```
+Once the tap is added, all formula are available as normal.
+
+`brew install <formula>`.
 
 ## Documentation
 
