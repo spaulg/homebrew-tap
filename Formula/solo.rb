@@ -5,7 +5,7 @@ class Solo < Formula
   
   url "git@github.com:cardio-sh/solo.git", 
       using: :git, 
-      tag: "v0.2"
+      tag: "v0.3"
 
   depends_on "go" => :build
   depends_on "protobuf" => :build
