@@ -5,7 +5,7 @@
 The tap is private, so needs to be added separately to an install and using a custom ssh based git url.
 Note that ssh agent authentication must be configured for the current user for the clone to succeed.
 
-`brew tap cardio-sh/tap git@github.com:cardio-sh/homebrew-tap.git`
+`brew tap spaulg/tap git@github.com:spaulg/homebrew-tap.git`
 
 ## Installing formula
 

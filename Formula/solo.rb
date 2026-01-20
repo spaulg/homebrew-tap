@@ -1,9 +1,9 @@
 class Solo < Formula
   desc "Solo development environment"
-  homepage "https://github.com/cardio-sh/solo"
+  homepage "https://github.com/spaulg/solo"
   license :cannot_represent
   
-  url "git@github.com:cardio-sh/solo.git", 
+  url "git@github.com:spaulg/solo.git",
       using: :git, 
       tag: "v0.4"
 
