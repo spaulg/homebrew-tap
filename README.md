@@ -1,11 +1,18 @@
-# cardio.sh homebrew Tap
+# My homebrew Tap
 
 ## Adding the tap
 
-The tap is private, so needs to be added separately to an install and using a custom ssh based git url.
-Note that ssh agent authentication must be configured for the current user for the clone to succeed.
+using https:
+
+`brew tap spaulg/tap`
+
+using ssh
 
 `brew tap spaulg/tap git@github.com:spaulg/homebrew-tap.git`
+
+or, install the tap and first formula in a single command:
+
+`brew install spaulg/tap/solo`
 
 ## Installing formula
 

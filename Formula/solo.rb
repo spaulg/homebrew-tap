@@ -1,7 +1,7 @@
 class Solo < Formula
   desc "Solo development environment"
   homepage "https://github.com/spaulg/solo"
-  license :cannot_represent
+  license "Apache-2.0"
   
   url "git@github.com:spaulg/solo.git",
       using: :git, 
