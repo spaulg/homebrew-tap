@@ -3,7 +3,7 @@ class Solo < Formula
   homepage "https://github.com/spaulg/solo"
   license "Apache-2.0"
   
-  url "https://github.com/spaulg/solo.git", tag: "v0.5", revision: "4ef290af345ecf9ba8ea9d78b2040befcdb8b2d2"
+  url "https://github.com/spaulg/solo.git", tag: "v0.6", revision: "a8eb33ae39c0cc31043ae614a8c4036209f16a4f"
 
   depends_on "go" => :build
   depends_on "protobuf" => :build
